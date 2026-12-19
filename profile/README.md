@@ -7,10 +7,10 @@ You could pronounce the name as `felis`!
 
 | What would you like to do? | Go to |
 |---|---|
-| Try an experimental browser | [noraneko](https://github.com/f3liz-casa/noraneko) |
+| Try an experimental browser (macOS Apple Silicon / Linux) | [noraneko](https://github.com/f3liz-casa/noraneko) |
 | Read about features you can add to it | [noraneko-registry](https://github.com/f3liz-casa/noraneko-registry) |
 | Add furigana to Japanese web pages | [Yukari Rubi](https://addons.mozilla.org/en-GB/firefox/addon/yukari-rubi/) |
-| Check a page layout as text | [senga](https://github.com/f3liz-casa/senga) |
+| For developers: check a page layout as text | [senga](https://github.com/f3liz-casa/senga) |
 
 I wish your happiness. ❤  
 Have a nya-ice day! :3 mㅡㅈㅡm
